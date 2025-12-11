@@ -3,7 +3,6 @@ import ReactFlow, {
   Background,
   Controls,
   MiniMap,
-  ReactFlowProvider,
 } from 'reactflow';
 import 'reactflow/dist/style.css';
 import { nodeTypes } from './nodes';

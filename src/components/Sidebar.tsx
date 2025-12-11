@@ -1,10 +1,6 @@
 import { useCallback } from 'react';
 import { NodeType } from '../types/workflow';
 
-interface Props {
-  onAddNode: (type: NodeType) => void;
-}
-
 const nodeTypes: Array<{ type: NodeType; label: string; color: string }> = [
   { type: 'start', label: 'Start', color: 'bg-blue-500' },
   { type: 'task', label: 'Task', color: 'bg-green-500' },
@@ -13,7 +9,7 @@ const nodeTypes: Array<{ type: NodeType; label: string; color: string }> = [
   { type: 'end', label: 'End', color: 'bg-red-500' },
 ];
 
-export default function Sidebar({ onAddNode }: Props) {
+export default function Sidebar() {
   const handleDragStart = useCallback(
     (event: React.DragEvent, nodeType: NodeType) => {
       event.dataTransfer.setData('application/reactflow', nodeType);

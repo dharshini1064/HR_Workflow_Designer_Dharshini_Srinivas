@@ -1,8 +1,8 @@
 import axios from 'axios';
-import { Automation, SimulationResult, NodeData } from '../types/workflow';
+import { Automation, SimulationResult } from '../types/workflow';
 
 // Use environment variable for production, fallback to /api for local dev
-const API_BASE_URL = import.meta.env.VITE_API_URL || '/api';
+const API_BASE_URL = (import.meta.env?.VITE_API_URL as string) || '/api';
 
 export const api = {
   async getAutomations(): Promise<Automation[]> {

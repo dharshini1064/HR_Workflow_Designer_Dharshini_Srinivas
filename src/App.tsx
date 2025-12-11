@@ -20,7 +20,6 @@ function App() {
     addNode,
     updateNodeData,
     deleteNode,
-    deleteEdge,
     onNodeClick,
     onPaneClick,
     setSelectedNode,
@@ -66,7 +65,7 @@ function App() {
   return (
     <ReactFlowProvider>
       <div className="flex h-screen bg-gray-100">
-        <Sidebar onAddNode={addNode} />
+        <Sidebar />
         
         <div className="flex-1 flex flex-col">
           <div className="bg-white border-b border-gray-200 px-4 py-3 flex items-center justify-between">
